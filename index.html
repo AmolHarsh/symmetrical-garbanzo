@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My GitHub Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="container">
+      <h1>My First GitHub Pages Site</h1>
+      <p>A simple website hosted for free on GitHub Pages.</p>
+      <a class="btn" href="#about">Learn more</a>
+    </header>
+
+    <main class="container">
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p>
+          This site is built with plain HTML and CSS and deployed using GitHub Pages.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Next ideas</h2>
+        <ul>
+          <li>Add more pages (like <code>about.html</code>)</li>
+          <li>Add images</li>
+          <li>Add a contact section</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© <span id="year"></span> Your Name</small>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
